@@ -1,0 +1,466 @@
+Assignment 1 – Personal Finance Tracker Application
+CO1
+1. Aim
+To implement a Personal Finance Tracker using Java to manage daily expenses under different categories.
+2. Theory
+A Personal Finance Tracker is an application used to record and manage daily expenses such as food, travel and shopping. It calculates category-wise totals, identifies the highest and lowest expense days and provides a menu-driven interface.
+3. Java Concepts Used
+1. Variables and Data Types: Variables store expense amounts, categories, days and menu choices. Integer, double and String data types are used.
+
+2. Scanner Class: Used to accept expense details and menu choices from the user through the keyboard.
+
+3. Arrays: Used to store multiple expense amounts, categories and corresponding days.
+
+4. Loops: Used to accept, display and process multiple expense records.
+- For loop processes expense records.
+- Do-While loop repeats the menu until Exit is selected.
+5. Conditional Statements: If-else statements compare expense amounts and categories to calculate totals and identify highest and lowest expense days.
+
+6. Switch Statement: Performs different operations according to the selected menu option.
+
+7. Menu-Driven Programming: Provides options such as Add Expense, Display Expenses, Calculate Total and Exit.
+4. Algorithm
+1. Start the program.
+2. Import Scanner and create its object.
+3. Declare arrays for expense amounts, categories and days.
+4. Accept expense details from the user and store them in arrays.
+5. Display the menu using a do-while loop.
+6. Accept the user's choice.
+7. Use switch to perform the selected operation.
+8. Calculate category-wise totals using loops and conditions.
+9. Calculate daily totals and identify the highest and lowest expense days.
+10. Display the results.
+11. Repeat until the user selects Exit.
+12. Stop the program.
+5. Working
+The program accepts expense details and stores them in arrays. The user selects an operation from the menu. Loops process the records, while conditional statements calculate category-wise totals and compare daily expenses. The menu continues until Exit is selected.
+6. Result
+Thus, the Personal Finance Tracker was successfully implemented using Java arrays, loops and conditional statements.
+
+
+
+
+Assignment 2 – Student Marks Analyzer System
+CO1
+1. Aim
+To develop a Student Marks Analyzer using Java to manage and analyze students' marks across different subjects.
+2. Theory
+A Student Marks Analyzer is an application used to store and analyze students' academic marks. It accepts marks for different subjects and processes them to understand student performance.
+3. Java Concepts Used
+1. Variables and Data Types: Used to store student details, subject marks and calculated results.
+
+2. Scanner Class: Accepts the number of students and their subject marks through keyboard input.
+
+3. Arrays: Store multiple students' marks and subject-wise information.
+
+4. For Loop: Used to accept marks, display records and calculate results for multiple students.
+
+5. If-Else Statements: Used to compare marks and check conditions such as pass or fail, if required.
+
+6. Nested Loops: A loop inside another loop. It can be used to process multiple students and their multiple subjects.
+
+7. Switch Statement: Can be used to provide different menu operations.
+4. Algorithm
+1. Start the program.
+2. Import Scanner and create its object.
+3. Accept the number of students and subjects.
+4. Declare an array to store students' marks.
+5. Use nested loops to accept marks for each student.
+6. Store the marks in the array.
+7. Calculate and analyze marks using loops.
+8. Use conditions wherever required.
+9. Display student marks and analysis.
+10. Stop the program.
+5. Working
+The program accepts marks for multiple students across different subjects. The marks are stored in arrays. Loops process the stored data, and conditional statements are used to analyze student performance. Finally, the results are displayed.
+6. Result
+Thus, the Student Marks Analyzer was successfully implemented using Java arrays, loops and conditional statements.
+
+
+
+
+Assignment 3 – Student Grade Management System
+CO2
+1. Aim
+To develop a Student Grade Management System using Java classes and objects to calculate students' total marks, average and grades.
+2. Theory
+A Student Grade Management System manages the marks and academic performance of multiple students. It uses a Student class to store student information and calculate total marks, average and grades. It also displays students in ranked order according to their performance.
+3. Java Concepts Used
+1. Class: A class is a blueprint used to create objects. Here, Student is the class containing student details and marks.
+
+2. Object: An object is an instance of a class. Separate Student objects are created for different students.
+
+3. Variables and Data Types: Used to store names, roll numbers, subject marks, total and average.
+
+4. Constructor: A special method that runs automatically when an object is created. It initializes student details.
+
+5. Methods: Blocks of code used to perform tasks. Separate methods can calculate total, average and grade.
+
+6. Encapsulation: Combines data and methods inside a class and controls access to data using private and public members.
+
+7. Arrays: Used to store marks of multiple subjects.
+
+8. Loops: Used to calculate total marks and process multiple students.
+
+9. Conditional Statements: Used to assign grades according to marks or average.
+
+10. Sorting: Arranges students according to their total marks to display rankings.
+4. Algorithm
+1. Start the program.
+2. Create a Student class.
+3. Declare student details and marks.
+4. Create a constructor to initialize student information.
+5. Create methods to calculate total, average and grade.
+6. Accept details of multiple students.
+7. Create Student objects and store their information.
+8. Calculate total marks, average and grades.
+9. Sort students according to their performance.
+10. Display the ranked list.
+11. Stop the program.
+5. Working
+The program creates Student objects to store individual student details. Methods calculate total marks, average and grades. Multiple students are processed, and their records are sorted according to performance to display rankings.
+6. Result
+Thus, the Student Grade Management System was successfully implemented using Java classes, objects and object-oriented programming concepts.
+
+
+
+
+Assignment 4 – Vehicle Rental System Using Interface
+CO2
+1. Aim
+To develop a Vehicle Rental System using inheritance and interfaces to calculate rent for different types of vehicles.
+2. Theory
+A Vehicle Rental System is an application used to calculate the rental cost of vehicles such as cars, bikes and trucks. It uses a common Vehicle class and separate child classes for different vehicle types. The Rentable interface defines the method used to calculate rent.
+3. Java Concepts Used
+1. Class: A blueprint used to create objects. Vehicle, Car, Bike and Truck are classes in this program.
+
+2. Inheritance: Allows a child class to acquire properties and methods from a parent class. Car, Bike and Truck inherit from Vehicle using extends.
+
+3. Parent Class: The main class from which other classes inherit. Here, Vehicle is the parent class.
+
+4. Child Class: A class that inherits from another class. Car, Bike and Truck are child classes.
+
+5. Interface: A blueprint that defines methods a class must implement. Rentable is the interface in this program.
+
+6. Implements Keyword: Used by a class to implement an interface and provide its method definitions.
+
+7. Method Overriding: Allows a child class to provide its own implementation of an inherited method. Different vehicle classes can calculate rent differently.
+
+8. Polymorphism: Allows a common interface or parent reference to represent different types of objects.
+
+9. Methods: Used to calculate rent based on vehicle type and rental hours.
+
+10. Constructor: Initializes vehicle details when an object is created.
+4. Algorithm
+1. Start the program.
+2. Create a Vehicle base class with common vehicle details.
+3. Create Car, Bike and Truck subclasses using inheritance.
+4. Create a Rentable interface with the calculateRent method.
+5. Implement the Rentable interface in the vehicle classes.
+6. Override the calculateRent method for each vehicle type.
+7. Accept vehicle type and rental hours from the user.
+8. Calculate rent according to the selected vehicle.
+9. Generate and display the customer invoice.
+10. Stop the program.
+5. Working
+The program uses Vehicle as a common parent class. Car, Bike and Truck inherit its properties. The Rentable interface defines the calculateRent method. Each vehicle class provides its own rent calculation. Finally, the program displays the rental details and customer invoice.
+6. Result
+Thus, the Vehicle Rental System was successfully implemented using Java inheritance, interfaces and method overriding.
+
+
+
+
+Assignment 5 – Hospital Patient Record Manager With File Handling
+CO3
+1. Aim
+To develop a Hospital Patient Record Manager using Java exception handling and file handling to store, validate and display patient records.
+2. Theory
+A Hospital Patient Record Manager is an application used to maintain patient information such as name, age and other details. It validates patient data, handles invalid information using exceptions and stores records in a file for future use.
+3. Java Concepts Used
+1. Class and Object: A Patient class stores patient information, and objects represent individual patients.
+
+2. Exception: An unexpected error that occurs during program execution. For example, entering an invalid patient age.
+
+3. Exception Handling: Used to manage errors without abruptly stopping the program.
+
+4. Try Block: Contains code that may produce an exception.
+
+5. Catch Block: Handles the exception and displays an appropriate error message.
+
+6. Throw Keyword: Used to manually raise an exception when patient information is invalid.
+
+7. Custom Exception: A programmer-created exception. For example, InvalidAgeException can handle an invalid patient age.
+
+8. File Handling: Used to store patient records in a file and read them later.
+
+9. FileWriter: Used to write patient information into a file.
+
+10. FileReader: Used to read information from a file.
+
+11. BufferedReader: Reads text efficiently, including line by line.
+
+12. Try-With-Resources: Automatically closes files and other resources after their work is completed.
+4. Algorithm
+1. Start the program.
+2. Create a Patient class to store patient details.
+3. Accept patient information from the user.
+4. Validate the entered data.
+5. Use conditions to check patient age and other details.
+6. Raise a custom exception if invalid data is entered.
+7. Use FileWriter to store valid patient records in a file.
+8. Use try-with-resources to safely close the file.
+9. Read stored records using FileReader and BufferedReader.
+10. Display patient records.
+11. Handle exceptions using try and catch.
+12. Stop the program.
+5. Working
+The program accepts patient details and validates the entered information. If invalid data is found, an exception is raised and handled. Valid records are stored in a file and can be read and displayed whenever required. Try-with-resources ensures that files are closed safely.
+6. Result
+Thus, the Hospital Patient Record Manager was successfully implemented using Java exception handling and file handling.
+
+
+
+
+Assignment 6 – Employee Data Insights Engine Using Streams
+CO3
+1. Aim
+To develop an Employee Data Insights Engine using Java Streams to analyze employee records, calculate department-wise average salaries and filter employees.
+2. Theory
+An Employee Data Insights Engine is an application used to analyze employee information such as name, department and salary. Java Streams are used to process employee records, calculate average salaries, count employees in departments and filter employees according to salary.
+3. Java Concepts Used
+1. Class and Object: An Employee class stores employee details. Each employee is represented by an object.
+
+2. Collections: Used to store multiple employee objects, commonly using ArrayList.
+
+3. Streams: A Java feature used to process data from collections without manually handling every record.
+
+4. stream(): Converts a collection into a stream so that its data can be processed.
+
+5. filter(): Selects only records that satisfy a condition. For example, employees earning above a given salary.
+
+6. map(): Transforms data from one form to another. For example, extracting employee salaries from employee objects.
+
+7. collect(): Collects processed stream results into a collection.
+
+8. groupingBy(): Groups employee records according to a common property, such as department.
+
+9. count(): Counts the number of records in a group.
+
+10. average(): Calculates the average salary of employees.
+
+11. Comparator: Defines rules for comparing or sorting employee records when required.
+4. Algorithm
+1. Start the program.
+2. Create an Employee class with employee details.
+3. Accept employee records from the user.
+4. Store employee objects in a collection.
+5. Convert the collection into a stream using stream().
+6. Group employees according to their departments using groupingBy().
+7. Calculate the average salary of each department.
+8. Count employees in each department.
+9. Identify departments with the highest and lowest headcount.
+10. Filter employees according to the given salary threshold.
+11. Display the analysis results.
+12. Stop the program.
+5. Working
+The program stores employee records in a collection and processes them using Java Streams. The groupingBy method groups employees by department. Average and count operations analyze department information, while filter selects employees according to the salary threshold.
+6. Result
+Thus, the Employee Data Insights Engine was successfully implemented using Java Streams and Collections.
+
+
+
+
+Assignment 7 – Smart Inventory Manager Using Collections and Generics
+CO4
+1. Aim
+To develop a Smart Inventory Management System using Java Collections and Generics to manage product details.
+2. Theory
+An Inventory Management System is an application used to manage products with details such as ID, name, quantity and price. It allows users to add, update, delete, search and sort products. Collections and Generics help store and manage product records efficiently.
+3. Java Concepts Used
+1. Class and Object: A Product class stores product details, and objects represent individual products.
+
+2. Collections: A Java framework used to store and manage groups of objects.
+
+3. ArrayList: A dynamic collection that can grow or shrink automatically. It stores multiple Product objects.
+
+4. Generics: Allow us to specify the type of data stored in a collection. For example, ArrayList<Product> stores Product objects.
+
+5. add(): Adds a new product to the collection.
+
+6. get(): Accesses a product using its index.
+
+7. set(): Updates an existing product at a particular index.
+
+8. remove(): Deletes a product from the collection.
+
+9. Comparator: Defines custom rules for sorting products by price or quantity.
+
+10. Searching: Used to find a particular product using its name or ID.
+
+11. CRUD Operations: Represents Create, Read, Update and Delete operations used to manage product records.
+4. Algorithm
+1. Start the program.
+2. Create a Product class with ID, name, quantity and price.
+3. Create an ArrayList of Product objects.
+4. Display the menu to the user.
+5. Accept the user's choice.
+6. Add new products using add().
+7. Display products using a loop.
+8. Update product details using set().
+9. Delete products using remove().
+10. Sort products by price or quantity using Comparator.
+11. Search products by name.
+12. Repeat the menu until Exit is selected.
+13. Stop the program.
+5. Working
+The program stores product objects in an ArrayList. Users can add, display, update and delete products. Sorting arranges products according to price or quantity, while searching finds products by name. Generics ensure that the collection stores the correct data type.
+6. Result
+Thus, the Smart Inventory Management System was successfully implemented using Java Collections and Generics.
+
+
+
+
+Assignment 8 – Online Movie Rating Analyzer Using Collections
+CO4
+1. Aim
+To develop an Online Movie Rating Analyzer using Java Collections to store, sort and analyze movie information.
+2. Theory
+A Movie Rating Analyzer is an application used to manage movie details such as title, genre, rating and release year. It allows users to sort movies by rating or year, filter movies by genre and identify the highest-rated movie in each genre.
+3. Java Concepts Used
+1. Class and Object: A Movie class stores movie details. Each movie is represented by an object.
+
+2. Collections: Used to store and manage multiple movie objects.
+
+3. ArrayList: Stores movie records in a dynamic collection.
+
+4. Generics: Specify the type of objects stored. For example, ArrayList<Movie> stores Movie objects.
+
+5. Comparator: Defines custom sorting rules for movies.
+
+6. Sorting: Arranges movies by rating or release year. Movies can be sorted in ascending or descending order.
+
+7. Filtering: Selects movies that satisfy a condition, such as displaying only action movies.
+
+8. Searching and Comparison: Used to find the highest-rated movie within each genre by comparing movie ratings.
+
+9. forEach(): Performs an operation on each movie record, such as displaying movie details.
+
+10. Formatted Output: Displays movie information in a clean and organized format.
+4. Algorithm
+1. Start the program.
+2. Create a Movie class with title, genre, rating and year.
+3. Create an ArrayList to store Movie objects.
+4. Accept movie details from the user.
+5. Add movie records to the collection.
+6. Display the menu.
+7. Sort movies by rating or year using Comparator.
+8. Filter movies according to genre.
+9. Compare movie ratings to find the highest-rated movie in each genre.
+10. Display the results in formatted output.
+11. Stop the program.
+5. Working
+The program stores movie objects in an ArrayList. Comparator is used to sort movies by rating or year. Filtering selects movies of a particular genre. The program compares ratings within each genre to identify the highest-rated movie and displays the results.
+6. Result
+Thus, the Online Movie Rating Analyzer was successfully implemented using Java Collections, Generics and Comparator.
+
+
+
+
+Assignment 9 – Smart Banking Simulator Using Multithreading
+CO5
+1. Aim
+To implement a Smart Banking Simulator using Java Multithreading and Synchronization to perform deposit and withdrawal operations on a shared bank account.
+2. Theory
+A Smart Banking Simulator is an application in which multiple customer threads perform deposit and withdrawal operations on a shared bank account. Synchronization is used to protect the account balance from incorrect updates. The program compares the results with and without synchronization.
+3. Java Concepts Used
+1. Class and Object: BankAccount stores the account balance, while Customer represents individual customers.
+
+2. Thread: A thread is a small unit of execution inside a program. Each customer can perform banking operations through a separate thread.
+
+3. Multithreading: Allows multiple threads to execute within the same program.
+
+4. Thread Class: Used to create customer threads by extending the Thread class.
+
+5. run(): Contains the task that a thread performs.
+
+6. start(): Starts a new thread and executes its run() method.
+
+7. join(): Makes the main thread wait until another thread finishes its execution.
+
+8. Shared Resource: A resource accessed by multiple threads. In this program, the bank account balance is the shared resource.
+
+9. Race Condition: Occurs when multiple threads access and update shared data without proper control, which may produce incorrect results.
+
+10. Synchronization: Controls access to shared resources so that only one thread at a time can execute a protected section using the same lock.
+
+11. Synchronized Keyword: Used to protect methods or code blocks from conflicting access by multiple threads.
+4. Algorithm
+1. Start the program.
+2. Create a BankAccount class with an initial balance.
+3. Create deposit and withdrawal methods without synchronization.
+4. Create synchronized deposit and withdrawal methods.
+5. Create a Customer class by extending Thread.
+6. Accept customer transaction details from the user.
+7. Create multiple customer threads.
+8. Start all customer threads using start().
+9. Use join() to wait for all threads to complete.
+10. Execute the transactions without synchronization and record the final balance.
+11. Repeat the same transactions with synchronization.
+12. Compare both final balances.
+13. Display the results.
+14. Stop the program.
+5. Working
+Multiple customer threads perform deposit and withdrawal operations on the same bank account. Without synchronization, multiple threads may update the balance simultaneously, causing a race condition. With synchronization, access to the shared balance is controlled. The final balances are compared to understand the importance of synchronization.
+6. Result
+Thus, the Smart Banking Simulator was successfully implemented using Java Multithreading and Synchronization, and the results with and without synchronization were compared.
+
+
+
+
+Assignment 10 – Real-Time Auction Processing System Using Modern Concurrency
+CO5
+1. Aim
+To develop a Real-Time Auction Processing System using Java Modern Concurrency to process multiple bids simultaneously and identify the winning bidder.
+2. Theory
+A Real-Time Auction System is an application where multiple bidders place bids for an item. Modern concurrency is used to process bids through multiple tasks. The system stores bids safely, records timestamps and identifies the highest valid bid as the winner.
+3. Java Concepts Used
+1. Class and Object: A Bid class stores bidder details, bid amount and timestamp. Each bid is represented by an object.
+
+2. Concurrency: Allows multiple tasks to make progress during overlapping periods.
+
+3. Multithreading: Allows multiple bidder tasks to execute using separate threads.
+
+4. ExecutorService: A Java feature used to manage and execute multiple tasks without manually creating every thread.
+
+5. Thread Pool: A group of reusable threads that execute submitted tasks.
+
+6. Virtual Threads: Lightweight threads provided by modern Java to handle a large number of concurrent tasks efficiently.
+
+7. submit(): Submits a task to an ExecutorService for execution.
+
+8. Concurrent Collections: Collections designed to handle access from multiple threads safely.
+
+9. ConcurrentLinkedQueue: A thread-safe queue that can store multiple bid records.
+
+10. Synchronization: Helps protect shared data from conflicting updates when multiple threads access it.
+
+11. Timestamp: Records the date and time when a bid is placed.
+
+12. Dynamic Winner Identification: Compares valid bids and identifies the highest bid as the current winner.
+4. Algorithm
+1. Start the program.
+2. Create a Bid class containing bidder details, amount and timestamp.
+3. Accept the number of bidders and their bid details.
+4. Create an ExecutorService or virtual threads to process bids.
+5. Submit each bid as a separate task.
+6. Process the bids concurrently.
+7. Store the bid records in a thread-safe collection.
+8. Record the timestamp of each bid.
+9. Identify the highest valid bid after processing all bids.
+10. Display the winning bidder, bid amount and timestamp.
+11. Shut down the ExecutorService if used.
+12. Stop the program.
+5. Working
+The program accepts bids from multiple users and processes them using ExecutorService or virtual threads. Each bid is stored safely in a concurrent collection with its timestamp. The program compares valid bid amounts and identifies the highest bidder as the winner.
+6. Result
+Thus, the Real-Time Auction Processing System was successfully implemented using Java Modern Concurrency, ExecutorService or Virtual Threads and Concurrent Collections.
